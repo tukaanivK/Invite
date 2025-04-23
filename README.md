@@ -1,3 +1,3 @@
-# kamedayo
+# fortnight
 
 うぃき
